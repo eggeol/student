@@ -1,0 +1,125 @@
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1e1b80;
+  padding: 0.75rem 9%;
+  position: relative;
+  z-index: 1000;
+
+  .navbar-left .logo {
+    height: 50px;
+    width: auto;
+  }
+
+  .navbar-right {
+    display: flex;
+    font-size: 14px;
+    align-items: center;
+    gap: 2rem;
+
+    .nav-link {
+      color: #fff;
+      font-weight: 600;
+      text-decoration: underline orange;
+    }
+
+    .nav-user {
+      color: #91ff00;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+  }
+
+  .hamburger {
+    display: none;
+    font-size: 1.5rem;
+    color: #fff;
+    cursor: pointer;
+  }
+}
+
+/* Show hamburger and stack menu on small screens */
+@media (max-width: 1292px) {
+  .navbar {
+    padding: 0.75rem 8%;
+    position: relative;
+    z-index: 1000;
+
+    .navbar-right {
+      flex-direction: column;
+      position: absolute;
+      top: 70px;
+      right: 0;
+      width: 200px;
+      background-color: #1e1b80;
+      display: none;
+      border-radius: 0 0 12px 12px;
+      padding: 1rem;
+
+      &.active {
+        display: flex;
+      }
+    }
+
+    .hamburger {
+      display: block;
+    }
+  }
+}
+
+/* =========================
+   Default Container / Cards
+========================= */
+.default-container {
+  background: #fff;
+  padding: 1rem 1.5rem;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease;
+
+  h5 {
+    font-weight: 600;
+    margin: 0;
+  }
+
+  p {
+    margin: 0.25rem 0;
+  }
+
+  &.d-flex {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+}
+/* =========================
+   Status Styles
+========================= */
+.status-approved {
+  color: #155724;
+  background-color: #d4edda;
+  border-left: 5px solid #28a745;
+  padding: 0.2rem 0.5rem;
+  border-radius: 10px;
+}
+
+.status-pending {
+  color: #856404;
+  background-color: #fff8e1;
+  border-left: 5px solid #ffc107;
+  padding: 0.2rem 0.5rem;
+  border-radius: 10px;
+}
+
+.status-needs-compliance {
+  color: #721c24;
+  background-color: #fde2e2;
+  border-left: 5px solid #dc3545;
+  padding: 0.2rem 0.5rem;
+  border-radius: 10px;
+}

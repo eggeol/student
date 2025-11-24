@@ -1,0 +1,11 @@
+services:
+  mis-portal:
+    build:
+      context: .
+    ports:
+      - "4202:4200"
+    volumes:
+      - .:/app
+      - /app/node_modules
+    environment:
+      - NODE_ENV=development
